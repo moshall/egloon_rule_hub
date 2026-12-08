@@ -11,11 +11,11 @@
     "source": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_direct_list.module",
     "source_format": "shadowrocket",
     "domain_only": false,
-    "count": 110159,
+    "count": 109475,
     "skipped": {
       "URL-REGEX": 8
     },
-    "sha256": "5e72c757d45eab310c093475b01a4ee87c4486ac49bb823627e1d8718a96a7bf"
+    "sha256": "5ff1971d2ecfbb338200353b71f2c70131b22d59f323bcf5dacc8b3e0c5ecb0c"
   },
   "route_32": {
     "source": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Lan.yaml",
