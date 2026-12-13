@@ -2,7 +2,10 @@ domain_set:
 - ai.google.dev
 - alkalimakersuite-pa.clients6.google.com
 - makersuite.google.com
+- alkalicore-pa.clients.google.com
 - alkalicore-pa.clients6.google.com
+- alkalimakersuite-pa.clients.google.com
+- webchannel-alkalimakersuite-pa.clients.google.com
 - webchannel-alkalimakersuite-pa.clients6.google.com
 - geminiweb-pa.clients.google.com
 - geminiweb-pa.clients6.google.com
@@ -14,8 +17,11 @@ domain_set:
 - daily-cloudcode-pa.googleapis.com
 - notebooklm-pa.googleapis.com
 - notebooklm.googleapis.com
+- aicode.clients.google.com
+- aicode.clients6.google.com
 - antigravity-pa.googleapis.com
 - antigravity.googleapis.com
+- antigravity.static.usercontent.goog
 domain_suffix_set:
 - bard.google.com
 - deepmind.com
@@ -48,6 +54,7 @@ domain_suffix_set:
 - opal.google
 - opal.google.com
 - antigravity.google
+- antigravity.google.com
 - antigravity-unleash.goog
 - stitch.withgoogle.com
 - gemma.ai
