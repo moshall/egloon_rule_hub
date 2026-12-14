@@ -45,6 +45,7 @@ payload:
 - DOMAIN-SUFFIX,doubaoapps.com
 - DOMAIN-SUFFIX,feishu.link
 - DOMAIN-SUFFIX,feishuapp.com
+- DOMAIN-SUFFIX,oceancloudapi.com
 - IP-CIDR,39.105.254.0/24
 - IP-CIDR,39.105.247.0/25
 - IP-CIDR,47.113.76.128/25
