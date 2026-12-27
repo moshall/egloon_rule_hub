@@ -15,7 +15,7 @@
     "skipped": {
       "URL-REGEX": 3
     },
-    "sha256": "2e49e74ca2ce45e1ca83c45f360dcfff8c7b591d61a8864da78a8a5041f468b1"
+    "sha256": "b36b221fd10b5988e057dd87de35e162885379020cf1285e160c689d592671c6"
   },
   "route_32": {
     "source": "https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Lan.yaml",
