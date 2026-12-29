@@ -30,6 +30,7 @@ domain_set:
 - notebooklm-pa.googleapis.com
 - notebooklm.googleapis.com
 - aisandbox-pa.googleapis.com
+- stitch.googleapis.com
 domain_suffix_set:
 - bard.google.com
 - deepmind.com
@@ -62,6 +63,7 @@ domain_suffix_set:
 - labs.google.com
 - opal.google
 - opal.google.com
+- stitch.google.com
 - stitch.withgoogle.com
 domain_keyword_set:
 - colab

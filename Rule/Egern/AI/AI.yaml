@@ -41,7 +41,9 @@ domain_set:
 - notebooklm-pa.googleapis.com
 - notebooklm.googleapis.com
 - aisandbox-pa.googleapis.com
+- stitch.googleapis.com
 - generativelanguage.googleapis.com
+- o30969.ingest.us.sentry.io
 - api.msn.com
 - api.statsig.com
 - assets.msn.com
@@ -136,6 +138,7 @@ domain_suffix_set:
 - labs.google.com
 - opal.google
 - opal.google.com
+- stitch.google.com
 - stitch.withgoogle.com
 - ads-twitter.com
 - cms-twdigitalassets.com

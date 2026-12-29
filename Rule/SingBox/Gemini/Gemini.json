@@ -33,7 +33,8 @@
         "labstailwind.pa.googleapis.com",
         "notebooklm-pa.googleapis.com",
         "notebooklm.googleapis.com",
-        "aisandbox-pa.googleapis.com"
+        "aisandbox-pa.googleapis.com",
+        "stitch.googleapis.com"
       ]
     },
     {
@@ -69,6 +70,7 @@
         "labs.google.com",
         "opal.google",
         "opal.google.com",
+        "stitch.google.com",
         "stitch.withgoogle.com"
       ]
     },
